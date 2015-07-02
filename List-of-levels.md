@@ -2,6 +2,8 @@ There are 100 (planned) **levels** in Skotos' Revenge. There are no "warp-only" 
 
 # Episode 1
 
+The HUNT enters the monastery in an attempt to stop the First Sacrament, the resurrection of General Darian.
+
 * [[E1A1: You're in Ruins]]
 * [[E1A2: Rude Awakening]]
 * [[E1A3: The Gauntlet]]
@@ -13,6 +15,8 @@ There are 100 (planned) **levels** in Skotos' Revenge. There are no "warp-only" 
 
 # Episode 2
 
+Going deeper within the citadel of the monastery, the HUNT attempts to stop the Second Sacrament, the resurrection of Sebastian Krist.
+
 * [[E2A1: Land of the Forbidden]]
 * [[E2A2: Samsara]]
 * [[E2A3: Pedestria Boys]]
@@ -23,6 +27,8 @@ There are 100 (planned) **levels** in Skotos' Revenge. There are no "warp-only" 
 * [[E2A8: Twilight Crumble]] _(secret level)_
 
 # Episode 3
+
+The HUNT makes their way through an underground bunker. The Triad certainly prepared for their backup plan.
 
 * [[E3A1: Firewall]]
 * [[E3A2: Shuttle Up]]
@@ -39,6 +45,8 @@ Episode 4 makes up the last 76 levels, and is split up into 9 blocks, each one (
 
 ## Block 1
 
+The HUNT finds themselves in a possibly distant secret base. All transmissions (besides the ones from the Skotos) are jammed, including GPS, so it's either stop the Third Sacrament, the resurrection of El Oscuro, or die trying.
+
 * [[E4A1: The Angel's Road]]
 * [[E4A2: Positive Valley]]
 * [[E4A3: The People's Road]] _(secret exit to E4A8)_
@@ -52,6 +60,8 @@ Episode 4 makes up the last 76 levels, and is split up into 9 blocks, each one (
 
 ## Block 2
 
+As long as the Skotos aliens are keeping in touch with the Earthlings, the Triad will never die, so it's time to ROTT in space!
+
 * [[E4A11: Ship of Fools]]
 * [[E4A12: Another World]] _(secret exit to E4A16)_
 * [[E4A13: El Oscuro's Fortress]]
@@ -61,15 +71,19 @@ Episode 4 makes up the last 76 levels, and is split up into 9 blocks, each one (
 
 ## Block 3
 
+Now that the HUNT has landed on planet Skotos, they must terminate the Skotos' communications uplink with Earth.
+
 * [[E4A17: Heart of Darkness]] _(secret exit to E4A23)_
 * [[E4A18: The Reserves]]
 * [[E4A19: Outpost]]
 * [[E4A20: No Thru Traffic]]
 * [[E4A21: Death Alley]]
-* [[E4A22: Launchpad]]
+* [[E4A22: The Skotos Connection]]
 * [[E4A23: Try Again]] _(secret level)_
 
 ## Block 4
+
+Looks like the Skotos has appropriated the Earth technology, thanks to Darian. Time to destroy their iron legions before they build another NME!
 
 * [[E4A24: Compulsion]]
 * [[E4A25: Turn It On]]
@@ -81,6 +95,8 @@ Episode 4 makes up the last 76 levels, and is split up into 9 blocks, each one (
 * [[E4A31: False Warp Zone]] _(secret level)_
 
 ## Block 5
+
+The Skotos converted an old village into some kind of necromantic cesspool. They may have taken over this planet, but they're not going to take over the earth!
 
 * [[E4A32: The Outback]]
 * [[E4A33: Dump of the Dead]]
@@ -94,6 +110,8 @@ Episode 4 makes up the last 76 levels, and is split up into 9 blocks, each one (
 
 ## Block 6
 
+To make sure the Skotos don't even think about messing with the Earth again, the HUNT storms their home turf, the castle where the Skotos high command resides.
+
 * [[E4A41: Anticipation]]
 * [[E4A42: No Meat Jokes, Please]]
 * [[E4A43: The Aliens' Court]]
@@ -106,6 +124,8 @@ Episode 4 makes up the last 76 levels, and is split up into 9 blocks, each one (
 * [[E4A50: Precious]]
 
 ## Block 7
+
+Wait, what's this? Another underground bunker? Looks like an entire newly-trained army of human Oscuridos is hiding something.
 
 All of the levels in this block are named after New Order songs.
 
@@ -123,6 +143,8 @@ All of the levels in this block are named after New Order songs.
 
 ## Block 8
 
+Looks like the Oscuridos have another ace up their sleeves. The Fourth Sacrament is to open a gate directly to Earth! Stop them!
+
 * [[E4A62: Rite of Passage]] _(secret exit to E4A72)_
 * [[E4A63: Brutal ROTT]] _(secret exit to E4A69)_
 * [[E4A64: Air Oscuro]]
@@ -137,6 +159,8 @@ All of the levels in this block are named after New Order songs.
 * [[E4A73: Area 42]] _(secret level, secret exit to E4A71)_
 
 ## Block 9
+
+Now back on Earth, the HUNT finishes off the Triad forces once and for all. Hopefully.
 
 * [[E4A74: Sweet Sweet Volcano]]
 * [[E4A75: Mandatory Vomitorium]]
