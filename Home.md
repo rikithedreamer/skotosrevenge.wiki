@@ -4,7 +4,7 @@
 
 ## Vision
 
-Each level is intended to push the limits of Rise of the Triad with a diverse set of enemies, traps, and secrets The difficulty is meant to be harder than The HUNT Begins and Dark War, but not as hard as Extreme ROTT.
+Each level is intended to push the limits of Rise of the Triad with a diverse set of enemies, traps, and secrets. The difficulty is meant to be harder than The HUNT Begins and Dark War, but not as hard as Extreme ROTT.
 
 ## Story
 
@@ -17,7 +17,7 @@ MI6, with the cooperation of the HUNT, sent a few of their agents to investigate
 3. Resurrect El Oscuro.
 4. ????
 
-Now the HUNT has to go in and stop these Sacraments before it's too late. There's no time to figure out what the fourth one is.
+Now the HUNT has to go in and stop these "sacraments" before it's too late. There's no time to figure out what the fourth one is.
 
 _(What were you expecting anyway, an epic Barrett/Freeley ship novella with a special guest appearance from a Tumblr OC?)_
 
