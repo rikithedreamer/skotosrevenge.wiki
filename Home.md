@@ -1,6 +1,6 @@
 # Skotos' Revenge
 
-**Skotos' Revenge** is a single-player add-on map pack designed by Ian "riki" Chipman for the original [Rise of the Triad](https://en.wikipedia.org/wiki/Rise_of_the_Triad). 100 levels are planned. The first release, v0.0, was uploaded to Google Drive on June 21, 2015 with six levels.
+**Skotos' Revenge** is a single-player add-on map pack designed by riki-xenon for the original [Rise of the Triad](https://en.wikipedia.org/wiki/Rise_of_the_Triad). 100 levels are planned. The first release, v0.0, was uploaded to Google Drive on June 21, 2015 with six levels. **This project is on hiatus until further notice.**
 
 ## Vision
 
